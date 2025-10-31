@@ -1,0 +1,7 @@
+{
+  "name": " Math Solver AI of AHK",
+  "description": "An AI-powered application to solve math problems. Users can either type their question or scan it using their device's camera to get a detailed, step-by-step solution.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
